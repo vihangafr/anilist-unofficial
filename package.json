@@ -1,0 +1,46 @@
+{
+  "name": "@vihangayt_npm/anilist-unofficial",
+  "version": "1.0.0",
+  "description": "Unofficial AniList client: anime search, trending, details, next episode and official streaming links. No API key, zero dependencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "anilist-unofficial": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/test.js",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "anilist",
+    "anime",
+    "anime-search",
+    "anime-info",
+    "graphql",
+    "whatsapp-bot",
+    "vihangayt"
+  ],
+  "author": "VihangaYT <https://vihangayt.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/anilist-unofficial.git"
+  },
+  "homepage": "https://github.com/vihangafr/anilist-unofficial#readme",
+  "bugs": {
+    "url": "https://github.com/vihangafr/anilist-unofficial/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
